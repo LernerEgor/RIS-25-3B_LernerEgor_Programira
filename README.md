@@ -1,1 +1,1 @@
-# RIS-25-3B_LernerEgor_Programira
+# RIS-25-3B_LernerEgor_Programming
