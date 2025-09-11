@@ -16,5 +16,5 @@
 - [ ] dumb
 
 <http://pstu.ru/>
-[text](url " ")
+[эдик](http://pstu.ru/ "эдик")
 [text][описание]
