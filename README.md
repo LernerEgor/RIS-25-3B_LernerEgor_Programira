@@ -18,5 +18,3 @@
 <http://pstu.ru/>
 [text](url " ")
 [text][описание]
-
-  
