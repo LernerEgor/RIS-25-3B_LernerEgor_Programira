@@ -23,6 +23,6 @@
 
 ![georg](https://img.nagradion.ru/images/normal/m/person2120866144.jpg "georg")
 
-'''
-print('hello')
-'''
+```C
+print("hello")
+```
