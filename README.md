@@ -18,4 +18,7 @@
 <http://pstu.ru/>
 
 [эдик](http://pstu.ru/ "эдик")
-[text][описание]
+
+[goga][url.pstu]
+
+![georg](https://img.nagradion.ru/images/normal/m/person2120866144.jpg "georg")
