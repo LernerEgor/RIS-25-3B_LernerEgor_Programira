@@ -21,4 +21,4 @@
 
 [goga][url.pstu]
 
-![georg](https://img.nagradion.ru/images/normal/m/person2120866144.jpg "georg")
+![georg](https://img.nagradion.ru/images/normal/m/person2120866144.jpg "georg)
